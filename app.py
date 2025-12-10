@@ -64,5 +64,6 @@ Code:
         # If it's an OpenAI quota/key error, return it to frontend for debugging
         return jsonify({"response": f"⚠️ Error: {str(e)}"})
 
-if __name__ == '__main__':
-    app.run(debug=True, host='0.0.0.0', port=5000)
+
+if __name__ == "__main__":
+    app.run(host="0.0.0.0", port=5000, debug=True)
